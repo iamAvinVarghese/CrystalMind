@@ -1,0 +1,14 @@
+{
+  "total_raw": 500,
+  "valid_processed": 500,
+  "dropped_missing_id": 0,
+  "dropped_duplicates": 0,
+  "dropped_invalid_structure": 0,
+  "properties_coverage": {
+    "band_gap": 500,
+    "formation_energy": 500,
+    "energy_above_hull": 500,
+    "bulk_modulus": 152,
+    "shear_modulus": 152
+  }
+}

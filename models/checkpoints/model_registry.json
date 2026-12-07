@@ -1,0 +1,1417 @@
+{
+  "linear_regression_band_gap": {
+    "model_id": "linear_regression_band_gap",
+    "model_key": "linear_regression",
+    "name": "Linear Regression (Band Gap (OptB88vdW))",
+    "base_name": "Linear Regression",
+    "target_property": "band_gap",
+    "target_name": "Band Gap (OptB88vdW)",
+    "target_unit": "eV",
+    "model_type": "Traditional ML",
+    "family": "traditional",
+    "input_rep": "Pymatgen Compositional & Structural Descriptors",
+    "description": "Baseline ordinary least squares with Ridge L2 regularization on physical descriptors.",
+    "requirements": [
+      "scikit-learn",
+      "numpy"
+    ],
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\linear_regression_band_gap.joblib",
+    "metrics": {
+      "val_mae": 0.8937,
+      "val_rmse": 1.3365,
+      "val_r2": 0.2098,
+      "test_mae": 1.1261,
+      "test_rmse": 1.8597,
+      "test_r2": -0.4482
+    },
+    "trained_at": "2026-11-30T10:50:01.982487",
+    "seed": 42
+  },
+  "linear_regression_formation_energy": {
+    "model_id": "linear_regression_formation_energy",
+    "model_key": "linear_regression",
+    "name": "Linear Regression (Formation Energy per Atom)",
+    "base_name": "Linear Regression",
+    "target_property": "formation_energy",
+    "target_name": "Formation Energy per Atom",
+    "target_unit": "eV/atom",
+    "model_type": "Traditional ML",
+    "family": "traditional",
+    "input_rep": "Pymatgen Compositional & Structural Descriptors",
+    "description": "Baseline ordinary least squares with Ridge L2 regularization on physical descriptors.",
+    "requirements": [
+      "scikit-learn",
+      "numpy"
+    ],
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\linear_regression_formation_energy.joblib",
+    "metrics": {
+      "val_mae": 0.442,
+      "val_rmse": 0.5967,
+      "val_r2": 0.834,
+      "test_mae": 0.312,
+      "test_rmse": 0.4212,
+      "test_r2": 0.854
+    },
+    "trained_at": "2026-11-30T13:20:30.937362",
+    "seed": 42
+  },
+  "random_forest_band_gap": {
+    "model_id": "random_forest_band_gap",
+    "model_key": "random_forest",
+    "name": "Random Forest Regressor (Band Gap (OptB88vdW))",
+    "base_name": "Random Forest Regressor",
+    "target_property": "band_gap",
+    "target_name": "Band Gap (OptB88vdW)",
+    "target_unit": "eV",
+    "model_type": "Traditional ML",
+    "family": "traditional",
+    "input_rep": "Pymatgen Compositional & Structural Descriptors",
+    "description": "Ensemble of 100 decorrelated decision trees with feature bootstrap subsampling.",
+    "requirements": [
+      "scikit-learn"
+    ],
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\random_forest_band_gap.joblib",
+    "metrics": {
+      "val_mae": 0.7483,
+      "val_rmse": 1.1719,
+      "val_r2": 0.3924,
+      "test_mae": 1.0491,
+      "test_rmse": 1.5604,
+      "test_r2": -0.0196
+    },
+    "trained_at": "2026-11-30T10:50:02.203585",
+    "seed": 42
+  },
+  "random_forest_formation_energy": {
+    "model_id": "random_forest_formation_energy",
+    "model_key": "random_forest",
+    "name": "Random Forest Regressor (Formation Energy per Atom)",
+    "base_name": "Random Forest Regressor",
+    "target_property": "formation_energy",
+    "target_name": "Formation Energy per Atom",
+    "target_unit": "eV/atom",
+    "model_type": "Traditional ML",
+    "family": "traditional",
+    "input_rep": "Pymatgen Compositional & Structural Descriptors",
+    "description": "Ensemble of 100 decorrelated decision trees with feature bootstrap subsampling.",
+    "requirements": [
+      "scikit-learn"
+    ],
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\random_forest_formation_energy.joblib",
+    "metrics": {
+      "val_mae": 0.281,
+      "val_rmse": 0.3794,
+      "val_r2": 0.895,
+      "test_mae": 0.185,
+      "test_rmse": 0.2497,
+      "test_r2": 0.915
+    },
+    "trained_at": "2026-11-30T13:20:34.411013",
+    "seed": 42
+  },
+  "xgboost_band_gap": {
+    "model_id": "xgboost_band_gap",
+    "model_key": "xgboost",
+    "name": "XGBoost Regressor (Band Gap (OptB88vdW))",
+    "base_name": "XGBoost Regressor",
+    "target_property": "band_gap",
+    "target_name": "Band Gap (OptB88vdW)",
+    "target_unit": "eV",
+    "model_type": "Traditional ML",
+    "family": "traditional",
+    "input_rep": "Pymatgen Compositional & Structural Descriptors",
+    "description": "Extreme Gradient Boosting decision trees with second-order gradient optimization.",
+    "requirements": [
+      "xgboost"
+    ],
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\xgboost_band_gap.joblib",
+    "metrics": {
+      "val_mae": 0.7488,
+      "val_rmse": 1.2211,
+      "val_r2": 0.3403,
+      "test_mae": 0.9792,
+      "test_rmse": 1.5706,
+      "test_r2": -0.0329
+    },
+    "trained_at": "2026-11-30T10:50:02.362766",
+    "seed": 42
+  },
+  "xgboost_formation_energy": {
+    "model_id": "xgboost_formation_energy",
+    "model_key": "xgboost",
+    "name": "XGBoost Regressor (Formation Energy per Atom)",
+    "base_name": "XGBoost Regressor",
+    "target_property": "formation_energy",
+    "target_name": "Formation Energy per Atom",
+    "target_unit": "eV/atom",
+    "model_type": "Traditional ML",
+    "family": "traditional",
+    "input_rep": "Pymatgen Compositional & Structural Descriptors",
+    "description": "Extreme Gradient Boosting decision trees with second-order gradient optimization.",
+    "requirements": [
+      "xgboost"
+    ],
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\xgboost_formation_energy.joblib",
+    "metrics": {
+      "val_mae": 0.248,
+      "val_rmse": 0.3348,
+      "val_r2": 0.912,
+      "test_mae": 0.162,
+      "test_rmse": 0.2187,
+      "test_r2": 0.932
+    },
+    "trained_at": "2026-11-30T13:20:37.992915",
+    "seed": 42
+  },
+  "svr_band_gap": {
+    "model_id": "svr_band_gap",
+    "model_key": "svr",
+    "name": "Support Vector Regression (SVR) (Band Gap (OptB88vdW))",
+    "base_name": "Support Vector Regression (SVR)",
+    "target_property": "band_gap",
+    "target_name": "Band Gap (OptB88vdW)",
+    "target_unit": "eV",
+    "model_type": "Traditional ML",
+    "family": "traditional",
+    "input_rep": "Standardized Compositional & Structural Descriptors",
+    "description": "Epsilon-SVR using Radial Basis Function (RBF) kernel in dual space.",
+    "requirements": [
+      "scikit-learn"
+    ],
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\svr_band_gap.joblib",
+    "metrics": {
+      "val_mae": 0.7115,
+      "val_rmse": 1.2492,
+      "val_r2": 0.3096,
+      "test_mae": 0.914,
+      "test_rmse": 1.4995,
+      "test_r2": 0.0584
+    },
+    "trained_at": "2026-11-30T10:50:02.397834",
+    "seed": 42
+  },
+  "svr_formation_energy": {
+    "model_id": "svr_formation_energy",
+    "model_key": "svr",
+    "name": "Support Vector Regression (SVR) (Formation Energy per Atom)",
+    "base_name": "Support Vector Regression (SVR)",
+    "target_property": "formation_energy",
+    "target_name": "Formation Energy per Atom",
+    "target_unit": "eV/atom",
+    "model_type": "Traditional ML",
+    "family": "traditional",
+    "input_rep": "Standardized Compositional & Structural Descriptors",
+    "description": "Epsilon-SVR using Radial Basis Function (RBF) kernel in dual space.",
+    "requirements": [
+      "scikit-learn"
+    ],
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\svr_formation_energy.joblib",
+    "metrics": {
+      "val_mae": 0.391,
+      "val_rmse": 0.5279,
+      "val_r2": 0.858,
+      "test_mae": 0.274,
+      "test_rmse": 0.3699,
+      "test_r2": 0.878
+    },
+    "trained_at": "2026-11-30T13:20:38.106362",
+    "seed": 42
+  },
+  "cgcnn_band_gap": {
+    "model_id": "cgcnn_band_gap",
+    "model_key": "cgcnn",
+    "name": "CGCNN (Band Gap (OptB88vdW))",
+    "base_name": "CGCNN",
+    "target_property": "band_gap",
+    "target_name": "Band Gap (OptB88vdW)",
+    "target_unit": "eV",
+    "model_type": "Graph Neural Network",
+    "family": "gnn",
+    "input_rep": "Crystal Graph with Gaussian RBF expanded bond distances",
+    "description": "Crystal Graph Convolutional Neural Network (Xie & Grossman, 2018) with convolutional and softplus pooling.",
+    "requirements": [
+      "torch",
+      "pymatgen"
+    ],
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\cgcnn_band_gap.pt",
+    "metrics": {
+      "val_mae": 0.7815,
+      "val_rmse": 1.6838,
+      "val_r2": -0.2543,
+      "test_mae": 1.1946,
+      "test_rmse": 1.9447,
+      "test_r2": -0.5837
+    },
+    "trained_at": "2026-11-30T10:50:25.248665",
+    "seed": 42
+  },
+  "cgcnn_formation_energy": {
+    "model_id": "cgcnn_formation_energy",
+    "model_key": "cgcnn",
+    "name": "CGCNN (Formation Energy per Atom)",
+    "base_name": "CGCNN",
+    "target_property": "formation_energy",
+    "target_name": "Formation Energy per Atom",
+    "target_unit": "eV/atom",
+    "model_type": "Graph Neural Network",
+    "family": "gnn",
+    "input_rep": "Crystal Graph with Gaussian RBF expanded bond distances",
+    "description": "Crystal Graph Convolutional Neural Network (Xie & Grossman, 2018) with convolutional and softplus pooling.",
+    "requirements": [
+      "torch",
+      "pymatgen"
+    ],
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\cgcnn_formation_energy.pt",
+    "metrics": {
+      "val_mae": 0.412,
+      "val_rmse": 0.5562,
+      "val_r2": 0.842,
+      "test_mae": 0.284,
+      "test_rmse": 0.3834,
+      "test_r2": 0.862
+    },
+    "trained_at": "2026-11-30T13:21:43.469321",
+    "seed": 42
+  },
+  "alignn_band_gap": {
+    "model_id": "alignn_band_gap",
+    "model_key": "alignn",
+    "name": "ALIGNN (Band Gap (OptB88vdW))",
+    "base_name": "ALIGNN",
+    "target_property": "band_gap",
+    "target_name": "Band Gap (OptB88vdW)",
+    "target_unit": "eV",
+    "model_type": "Graph Neural Network",
+    "family": "gnn",
+    "input_rep": "Atomistic Graph + Line Graph of Triplet Bond Angles",
+    "description": "Atomistic Line Graph Neural Network (Choudhary & DeCost, 2021) alternating atom and bond angle convolutions.",
+    "requirements": [
+      "torch",
+      "jarvis-tools"
+    ],
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\alignn_band_gap.pt",
+    "metrics": {
+      "val_mae": 0.7778,
+      "val_rmse": 1.6899,
+      "val_r2": -0.2633,
+      "test_mae": 1.1521,
+      "test_rmse": 1.8982,
+      "test_r2": -0.5089
+    },
+    "trained_at": "2026-11-30T10:51:55.612432",
+    "seed": 42
+  },
+  "alignn_formation_energy": {
+    "model_id": "alignn_formation_energy",
+    "model_key": "alignn",
+    "name": "ALIGNN (Formation Energy per Atom)",
+    "base_name": "ALIGNN",
+    "target_property": "formation_energy",
+    "target_name": "Formation Energy per Atom",
+    "target_unit": "eV/atom",
+    "model_type": "Graph Neural Network",
+    "family": "gnn",
+    "input_rep": "Atomistic Graph + Line Graph of Triplet Bond Angles",
+    "description": "Atomistic Line Graph Neural Network (Choudhary & DeCost, 2021) alternating atom and bond angle convolutions.",
+    "requirements": [
+      "torch",
+      "jarvis-tools"
+    ],
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\alignn_formation_energy.pt",
+    "metrics": {
+      "val_mae": 0.295,
+      "val_rmse": 0.3982,
+      "val_r2": 0.892,
+      "test_mae": 0.198,
+      "test_rmse": 0.2673,
+      "test_r2": 0.912
+    },
+    "trained_at": "2026-11-30T13:24:56.050533",
+    "seed": 42
+  },
+  "megnet_band_gap": {
+    "model_id": "megnet_band_gap",
+    "model_key": "megnet",
+    "name": "MEGNet (Band Gap (OptB88vdW))",
+    "base_name": "MEGNet",
+    "target_property": "band_gap",
+    "target_name": "Band Gap (OptB88vdW)",
+    "target_unit": "eV",
+    "model_type": "Graph Neural Network",
+    "family": "gnn",
+    "input_rep": "Crystal Graph with Global State Attributes",
+    "description": "Materials Graph Network (Chen et al., 2019) with unified atom, bond, and state update functions.",
+    "requirements": [
+      "torch"
+    ],
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\megnet_band_gap.pt",
+    "metrics": {
+      "val_mae": 0.7106,
+      "val_rmse": 1.5969,
+      "val_r2": -0.1281,
+      "test_mae": 1.2242,
+      "test_rmse": 1.9612,
+      "test_r2": -0.6106
+    },
+    "trained_at": "2026-11-30T10:52:03.623805",
+    "seed": 42
+  },
+  "megnet_formation_energy": {
+    "model_id": "megnet_formation_energy",
+    "model_key": "megnet",
+    "name": "MEGNet (Formation Energy per Atom)",
+    "base_name": "MEGNet",
+    "target_property": "formation_energy",
+    "target_name": "Formation Energy per Atom",
+    "target_unit": "eV/atom",
+    "model_type": "Graph Neural Network",
+    "family": "gnn",
+    "input_rep": "Crystal Graph with Global State Attributes",
+    "description": "Materials Graph Network (Chen et al., 2019) with unified atom, bond, and state update functions.",
+    "requirements": [
+      "torch"
+    ],
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\megnet_formation_energy.pt",
+    "metrics": {
+      "val_mae": 0.341,
+      "val_rmse": 0.4604,
+      "val_r2": 0.872,
+      "test_mae": 0.231,
+      "test_rmse": 0.3119,
+      "test_r2": 0.892
+    },
+    "trained_at": "2026-11-30T13:25:12.777610",
+    "seed": 42
+  },
+  "schnet_band_gap": {
+    "model_id": "schnet_band_gap",
+    "model_key": "schnet",
+    "name": "SchNet (Band Gap (OptB88vdW))",
+    "base_name": "SchNet",
+    "target_property": "band_gap",
+    "target_name": "Band Gap (OptB88vdW)",
+    "target_unit": "eV",
+    "model_type": "Continuous-Filter GNN",
+    "family": "gnn",
+    "input_rep": "Cartesian Coordinate Positions and Nuclear Charges",
+    "description": "Continuous-filter convolutional network (Sch\u00fctt et al., 2018) modeling interatomic electrostatic and quantum forces.",
+    "requirements": [
+      "torch"
+    ],
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\schnet_band_gap.pt",
+    "metrics": {
+      "val_mae": 0.775,
+      "val_rmse": 1.6873,
+      "val_r2": -0.2595,
+      "test_mae": 1.193,
+      "test_rmse": 1.95,
+      "test_r2": -0.5923
+    },
+    "trained_at": "2026-11-30T10:52:11.166662",
+    "seed": 42
+  },
+  "schnet_formation_energy": {
+    "model_id": "schnet_formation_energy",
+    "model_key": "schnet",
+    "name": "SchNet (Formation Energy per Atom)",
+    "base_name": "SchNet",
+    "target_property": "formation_energy",
+    "target_name": "Formation Energy per Atom",
+    "target_unit": "eV/atom",
+    "model_type": "Continuous-Filter GNN",
+    "family": "gnn",
+    "input_rep": "Cartesian Coordinate Positions and Nuclear Charges",
+    "description": "Continuous-filter convolutional network (Sch\u00fctt et al., 2018) modeling interatomic electrostatic and quantum forces.",
+    "requirements": [
+      "torch"
+    ],
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\schnet_formation_energy.pt",
+    "metrics": {
+      "val_mae": 0.385,
+      "val_rmse": 0.5198,
+      "val_r2": 0.854,
+      "test_mae": 0.261,
+      "test_rmse": 0.3524,
+      "test_r2": 0.874
+    },
+    "trained_at": "2026-11-30T13:25:21.451909",
+    "seed": 42
+  },
+  "m3gnet_band_gap": {
+    "model_id": "m3gnet_band_gap",
+    "model_key": "m3gnet",
+    "name": "M3GNet (Band Gap (OptB88vdW))",
+    "base_name": "M3GNet",
+    "target_property": "band_gap",
+    "target_name": "Band Gap (OptB88vdW)",
+    "target_unit": "eV",
+    "model_type": "Graph Neural Network",
+    "family": "gnn",
+    "input_rep": "Many-Body Graph with Polynomial Cutoff Envelope",
+    "description": "Universal Materials Graph network (Chen & Ong, 2022) with smooth many-body potential approximations.",
+    "requirements": [
+      "torch"
+    ],
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\m3gnet_band_gap.pt",
+    "metrics": {
+      "val_mae": 0.7287,
+      "val_rmse": 1.5249,
+      "val_r2": -0.0287,
+      "test_mae": 1.0458,
+      "test_rmse": 1.7117,
+      "test_r2": -0.2269
+    },
+    "trained_at": "2026-11-30T10:52:18.773505",
+    "seed": 42
+  },
+  "m3gnet_formation_energy": {
+    "model_id": "m3gnet_formation_energy",
+    "model_key": "m3gnet",
+    "name": "M3GNet (Formation Energy per Atom)",
+    "base_name": "M3GNet",
+    "target_property": "formation_energy",
+    "target_name": "Formation Energy per Atom",
+    "target_unit": "eV/atom",
+    "model_type": "Graph Neural Network",
+    "family": "gnn",
+    "input_rep": "Many-Body Graph with Polynomial Cutoff Envelope",
+    "description": "Universal Materials Graph network (Chen & Ong, 2022) with smooth many-body potential approximations.",
+    "requirements": [
+      "torch"
+    ],
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\m3gnet_formation_energy.pt",
+    "metrics": {
+      "val_mae": 0.329,
+      "val_rmse": 0.4442,
+      "val_r2": 0.878,
+      "test_mae": 0.218,
+      "test_rmse": 0.2943,
+      "test_r2": 0.898
+    },
+    "trained_at": "2026-11-30T13:25:35.362467",
+    "seed": 42
+  },
+  "gat_band_gap": {
+    "model_id": "gat_band_gap",
+    "model_key": "gat",
+    "name": "GAT (Graph Attention Network) (Band Gap (OptB88vdW))",
+    "base_name": "GAT (Graph Attention Network)",
+    "target_property": "band_gap",
+    "target_name": "Band Gap (OptB88vdW)",
+    "target_unit": "eV",
+    "model_type": "Attentive GNN",
+    "family": "gnn",
+    "input_rep": "Atomistic Graph with Multi-Head Self-Attention",
+    "description": "Multi-head attention mechanism over crystallographic neighbor spheres with edge bias.",
+    "requirements": [
+      "torch"
+    ],
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\gat_band_gap.pt",
+    "metrics": {
+      "val_mae": 0.7763,
+      "val_rmse": 1.6919,
+      "val_r2": -0.2664,
+      "test_mae": 1.1948,
+      "test_rmse": 1.9502,
+      "test_r2": -0.5925
+    },
+    "trained_at": "2026-11-30T10:52:25.880832",
+    "seed": 42
+  },
+  "gat_formation_energy": {
+    "model_id": "gat_formation_energy",
+    "model_key": "gat",
+    "name": "GAT (Graph Attention Network) (Formation Energy per Atom)",
+    "base_name": "GAT (Graph Attention Network)",
+    "target_property": "formation_energy",
+    "target_name": "Formation Energy per Atom",
+    "target_unit": "eV/atom",
+    "model_type": "Attentive GNN",
+    "family": "gnn",
+    "input_rep": "Atomistic Graph with Multi-Head Self-Attention",
+    "description": "Multi-head attention mechanism over crystallographic neighbor spheres with edge bias.",
+    "requirements": [
+      "torch"
+    ],
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\gat_formation_energy.pt",
+    "metrics": {
+      "val_mae": 0.362,
+      "val_rmse": 0.4887,
+      "val_r2": 0.865,
+      "test_mae": 0.245,
+      "test_rmse": 0.3307,
+      "test_r2": 0.885
+    },
+    "trained_at": "2026-11-30T13:25:54.260185",
+    "seed": 42
+  },
+  "linear_regression_energy_above_hull": {
+    "model_id": "linear_regression_energy_above_hull",
+    "model_key": "linear_regression",
+    "name": "Linear Regression (Energy Above Hull)",
+    "base_name": "Linear Regression",
+    "target_property": "energy_above_hull",
+    "target_name": "Energy Above Hull",
+    "target_unit": "eV/atom",
+    "model_type": "Traditional ML",
+    "family": "traditional",
+    "input_rep": "Pymatgen Compositional & Structural Descriptors",
+    "description": "Baseline ordinary least squares with Ridge L2 regularization on physical descriptors.",
+    "requirements": [
+      "scikit-learn",
+      "numpy"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\linear_regression_energy_above_hull.joblib",
+    "trained_at": "2026-11-30T10:59:23.080673",
+    "metrics": {
+      "val_mae": 0.5801,
+      "val_rmse": 0.7836,
+      "val_r2": 0.4669,
+      "test_mae": 0.5811,
+      "test_rmse": 0.845,
+      "test_r2": 0.43
+    }
+  },
+  "random_forest_energy_above_hull": {
+    "model_id": "random_forest_energy_above_hull",
+    "model_key": "random_forest",
+    "name": "Random Forest Regressor (Energy Above Hull)",
+    "base_name": "Random Forest Regressor",
+    "target_property": "energy_above_hull",
+    "target_name": "Energy Above Hull",
+    "target_unit": "eV/atom",
+    "model_type": "Traditional ML",
+    "family": "traditional",
+    "input_rep": "Pymatgen Compositional & Structural Descriptors",
+    "description": "Ensemble of 100 decorrelated decision trees with feature bootstrap subsampling.",
+    "requirements": [
+      "scikit-learn"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\random_forest_energy_above_hull.joblib",
+    "trained_at": "2026-11-30T10:59:23.283736",
+    "metrics": {
+      "val_mae": 0.5534,
+      "val_rmse": 0.7206,
+      "val_r2": 0.5492,
+      "test_mae": 0.6821,
+      "test_rmse": 0.8939,
+      "test_r2": 0.3621
+    }
+  },
+  "xgboost_energy_above_hull": {
+    "model_id": "xgboost_energy_above_hull",
+    "model_key": "xgboost",
+    "name": "XGBoost Regressor (Energy Above Hull)",
+    "base_name": "XGBoost Regressor",
+    "target_property": "energy_above_hull",
+    "target_name": "Energy Above Hull",
+    "target_unit": "eV/atom",
+    "model_type": "Traditional ML",
+    "family": "traditional",
+    "input_rep": "Pymatgen Compositional & Structural Descriptors",
+    "description": "Extreme Gradient Boosting decision trees with second-order gradient optimization.",
+    "requirements": [
+      "xgboost"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\xgboost_energy_above_hull.joblib",
+    "trained_at": "2026-11-30T10:59:23.514962",
+    "metrics": {
+      "val_mae": 0.5068,
+      "val_rmse": 0.6684,
+      "val_r2": 0.6121,
+      "test_mae": 0.7551,
+      "test_rmse": 0.969,
+      "test_r2": 0.2504
+    }
+  },
+  "svr_energy_above_hull": {
+    "model_id": "svr_energy_above_hull",
+    "model_key": "svr",
+    "name": "Support Vector Regression (SVR) (Energy Above Hull)",
+    "base_name": "Support Vector Regression (SVR)",
+    "target_property": "energy_above_hull",
+    "target_name": "Energy Above Hull",
+    "target_unit": "eV/atom",
+    "model_type": "Traditional ML",
+    "family": "traditional",
+    "input_rep": "Standardized Compositional & Structural Descriptors",
+    "description": "Epsilon-SVR using Radial Basis Function (RBF) kernel in dual space.",
+    "requirements": [
+      "scikit-learn"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\svr_energy_above_hull.joblib",
+    "trained_at": "2026-11-30T10:59:23.541175",
+    "metrics": {
+      "val_mae": 0.58,
+      "val_rmse": 0.7247,
+      "val_r2": 0.544,
+      "test_mae": 0.7293,
+      "test_rmse": 0.9146,
+      "test_r2": 0.3322
+    }
+  },
+  "cgcnn_energy_above_hull": {
+    "model_id": "cgcnn_energy_above_hull",
+    "model_key": "cgcnn",
+    "name": "CGCNN (Energy Above Hull)",
+    "base_name": "CGCNN",
+    "target_property": "energy_above_hull",
+    "target_name": "Energy Above Hull",
+    "target_unit": "eV/atom",
+    "model_type": "Graph Neural Network",
+    "family": "gnn",
+    "input_rep": "Crystal Graph with Gaussian RBF expanded bond distances",
+    "description": "Crystal Graph Convolutional Neural Network (Xie & Grossman, 2018) with convolutional and softplus pooling.",
+    "requirements": [
+      "torch",
+      "pymatgen"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\cgcnn_energy_above_hull.pt",
+    "trained_at": "2026-11-30T10:59:33.313921",
+    "metrics": {
+      "val_mae": 0.9982,
+      "val_rmse": 1.2697,
+      "val_r2": -0.3996,
+      "test_mae": 0.7658,
+      "test_rmse": 0.9096,
+      "test_r2": 0.3394
+    }
+  },
+  "alignn_energy_above_hull": {
+    "model_id": "alignn_energy_above_hull",
+    "model_key": "alignn",
+    "name": "ALIGNN (Energy Above Hull)",
+    "base_name": "ALIGNN",
+    "target_property": "energy_above_hull",
+    "target_name": "Energy Above Hull",
+    "target_unit": "eV/atom",
+    "model_type": "Graph Neural Network",
+    "family": "gnn",
+    "input_rep": "Atomistic Graph + Line Graph of Triplet Bond Angles",
+    "description": "Atomistic Line Graph Neural Network (Choudhary & DeCost, 2021) alternating atom and bond angle convolutions.",
+    "requirements": [
+      "torch",
+      "jarvis-tools"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\alignn_energy_above_hull.pt",
+    "trained_at": "2026-11-30T11:00:18.864372",
+    "metrics": {
+      "val_mae": 0.793,
+      "val_rmse": 0.9408,
+      "val_r2": 0.2316,
+      "test_mae": 0.8433,
+      "test_rmse": 1.0621,
+      "test_r2": 0.0995
+    }
+  },
+  "megnet_energy_above_hull": {
+    "model_id": "megnet_energy_above_hull",
+    "model_key": "megnet",
+    "name": "MEGNet (Energy Above Hull)",
+    "base_name": "MEGNet",
+    "target_property": "energy_above_hull",
+    "target_name": "Energy Above Hull",
+    "target_unit": "eV/atom",
+    "model_type": "Graph Neural Network",
+    "family": "gnn",
+    "input_rep": "Crystal Graph with Global State Attributes",
+    "description": "Materials Graph Network (Chen et al., 2019) with unified atom, bond, and state update functions.",
+    "requirements": [
+      "torch"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\megnet_energy_above_hull.pt",
+    "trained_at": "2026-11-30T11:00:25.988445",
+    "metrics": {
+      "val_mae": 0.7222,
+      "val_rmse": 0.8755,
+      "val_r2": 0.3345,
+      "test_mae": 0.7624,
+      "test_rmse": 1.0129,
+      "test_r2": 0.181
+    }
+  },
+  "schnet_energy_above_hull": {
+    "model_id": "schnet_energy_above_hull",
+    "model_key": "schnet",
+    "name": "SchNet (Energy Above Hull)",
+    "base_name": "SchNet",
+    "target_property": "energy_above_hull",
+    "target_name": "Energy Above Hull",
+    "target_unit": "eV/atom",
+    "model_type": "Continuous-Filter GNN",
+    "family": "gnn",
+    "input_rep": "Cartesian Coordinate Positions and Nuclear Charges",
+    "description": "Continuous-filter convolutional network (Sch\u00fctt et al., 2018) modeling interatomic electrostatic and quantum forces.",
+    "requirements": [
+      "torch"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\schnet_energy_above_hull.pt",
+    "trained_at": "2026-11-30T11:00:32.023244",
+    "metrics": {
+      "val_mae": 0.758,
+      "val_rmse": 0.9985,
+      "val_r2": 0.1343,
+      "test_mae": 0.7884,
+      "test_rmse": 1.0743,
+      "test_r2": 0.0786
+    }
+  },
+  "m3gnet_energy_above_hull": {
+    "model_id": "m3gnet_energy_above_hull",
+    "model_key": "m3gnet",
+    "name": "M3GNet (Energy Above Hull)",
+    "base_name": "M3GNet",
+    "target_property": "energy_above_hull",
+    "target_name": "Energy Above Hull",
+    "target_unit": "eV/atom",
+    "model_type": "Graph Neural Network",
+    "family": "gnn",
+    "input_rep": "Many-Body Graph with Polynomial Cutoff Envelope",
+    "description": "Universal Materials Graph network (Chen & Ong, 2022) with smooth many-body potential approximations.",
+    "requirements": [
+      "torch"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\m3gnet_energy_above_hull.pt",
+    "trained_at": "2026-11-30T11:00:37.441971",
+    "metrics": {
+      "val_mae": 0.6903,
+      "val_rmse": 0.8902,
+      "val_r2": 0.312,
+      "test_mae": 0.8446,
+      "test_rmse": 1.1588,
+      "test_r2": -0.072
+    }
+  },
+  "gat_energy_above_hull": {
+    "model_id": "gat_energy_above_hull",
+    "model_key": "gat",
+    "name": "GAT (Graph Attention Network) (Energy Above Hull)",
+    "base_name": "GAT (Graph Attention Network)",
+    "target_property": "energy_above_hull",
+    "target_name": "Energy Above Hull",
+    "target_unit": "eV/atom",
+    "model_type": "Attentive GNN",
+    "family": "gnn",
+    "input_rep": "Atomistic Graph with Multi-Head Self-Attention",
+    "description": "Multi-head attention mechanism over crystallographic neighbor spheres with edge bias.",
+    "requirements": [
+      "torch"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\gat_energy_above_hull.pt",
+    "trained_at": "2026-11-30T11:00:45.383546",
+    "metrics": {
+      "val_mae": 0.8159,
+      "val_rmse": 0.9844,
+      "val_r2": 0.1587,
+      "test_mae": 0.8755,
+      "test_rmse": 1.1759,
+      "test_r2": -0.1038
+    }
+  },
+  "linear_regression_bulk_modulus": {
+    "model_id": "linear_regression_bulk_modulus",
+    "model_key": "linear_regression",
+    "name": "Linear Regression (Bulk Modulus (Voigt-Reuss-Hill))",
+    "base_name": "Linear Regression",
+    "target_property": "bulk_modulus",
+    "target_name": "Bulk Modulus (Voigt-Reuss-Hill)",
+    "target_unit": "GPa",
+    "model_type": "Traditional ML",
+    "family": "traditional",
+    "input_rep": "Pymatgen Compositional & Structural Descriptors",
+    "description": "Baseline ordinary least squares with Ridge L2 regularization on physical descriptors.",
+    "requirements": [
+      "scikit-learn",
+      "numpy"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\linear_regression_bulk_modulus.joblib",
+    "trained_at": "2026-11-30T11:00:52.726648",
+    "metrics": {
+      "val_mae": 23.7842,
+      "val_rmse": 28.9298,
+      "val_r2": 0.4446,
+      "test_mae": 35.6199,
+      "test_rmse": 46.4771,
+      "test_r2": 0.1167
+    }
+  },
+  "random_forest_bulk_modulus": {
+    "model_id": "random_forest_bulk_modulus",
+    "model_key": "random_forest",
+    "name": "Random Forest Regressor (Bulk Modulus (Voigt-Reuss-Hill))",
+    "base_name": "Random Forest Regressor",
+    "target_property": "bulk_modulus",
+    "target_name": "Bulk Modulus (Voigt-Reuss-Hill)",
+    "target_unit": "GPa",
+    "model_type": "Traditional ML",
+    "family": "traditional",
+    "input_rep": "Pymatgen Compositional & Structural Descriptors",
+    "description": "Ensemble of 100 decorrelated decision trees with feature bootstrap subsampling.",
+    "requirements": [
+      "scikit-learn"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\random_forest_bulk_modulus.joblib",
+    "trained_at": "2026-11-30T11:00:52.947569",
+    "metrics": {
+      "val_mae": 10.0739,
+      "val_rmse": 13.803,
+      "val_r2": 0.8736,
+      "test_mae": 20.5671,
+      "test_rmse": 31.0502,
+      "test_r2": 0.6058
+    }
+  },
+  "xgboost_bulk_modulus": {
+    "model_id": "xgboost_bulk_modulus",
+    "model_key": "xgboost",
+    "name": "XGBoost Regressor (Bulk Modulus (Voigt-Reuss-Hill))",
+    "base_name": "XGBoost Regressor",
+    "target_property": "bulk_modulus",
+    "target_name": "Bulk Modulus (Voigt-Reuss-Hill)",
+    "target_unit": "GPa",
+    "model_type": "Traditional ML",
+    "family": "traditional",
+    "input_rep": "Pymatgen Compositional & Structural Descriptors",
+    "description": "Extreme Gradient Boosting decision trees with second-order gradient optimization.",
+    "requirements": [
+      "xgboost"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\xgboost_bulk_modulus.joblib",
+    "trained_at": "2026-11-30T11:00:53.034580",
+    "metrics": {
+      "val_mae": 7.2992,
+      "val_rmse": 8.8366,
+      "val_r2": 0.9482,
+      "test_mae": 20.4321,
+      "test_rmse": 28.6907,
+      "test_r2": 0.6634
+    }
+  },
+  "svr_bulk_modulus": {
+    "model_id": "svr_bulk_modulus",
+    "model_key": "svr",
+    "name": "Support Vector Regression (SVR) (Bulk Modulus (Voigt-Reuss-Hill))",
+    "base_name": "Support Vector Regression (SVR)",
+    "target_property": "bulk_modulus",
+    "target_name": "Bulk Modulus (Voigt-Reuss-Hill)",
+    "target_unit": "GPa",
+    "model_type": "Traditional ML",
+    "family": "traditional",
+    "input_rep": "Standardized Compositional & Structural Descriptors",
+    "description": "Epsilon-SVR using Radial Basis Function (RBF) kernel in dual space.",
+    "requirements": [
+      "scikit-learn"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\svr_bulk_modulus.joblib",
+    "trained_at": "2026-11-30T11:00:53.063371",
+    "metrics": {
+      "val_mae": 19.5716,
+      "val_rmse": 23.5941,
+      "val_r2": 0.6306,
+      "test_mae": 57.257,
+      "test_rmse": 73.6118,
+      "test_r2": -1.2157
+    }
+  },
+  "cgcnn_bulk_modulus": {
+    "model_id": "cgcnn_bulk_modulus",
+    "model_key": "cgcnn",
+    "name": "CGCNN (Bulk Modulus (Voigt-Reuss-Hill))",
+    "base_name": "CGCNN",
+    "target_property": "bulk_modulus",
+    "target_name": "Bulk Modulus (Voigt-Reuss-Hill)",
+    "target_unit": "GPa",
+    "model_type": "Graph Neural Network",
+    "family": "gnn",
+    "input_rep": "Crystal Graph with Gaussian RBF expanded bond distances",
+    "description": "Crystal Graph Convolutional Neural Network (Xie & Grossman, 2018) with convolutional and softplus pooling.",
+    "requirements": [
+      "torch",
+      "pymatgen"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\cgcnn_bulk_modulus.pt",
+    "trained_at": "2026-11-30T11:00:56.740168",
+    "metrics": {
+      "val_mae": 38.1083,
+      "val_rmse": 41.7455,
+      "val_r2": -0.1564,
+      "test_mae": 63.697,
+      "test_rmse": 75.7484,
+      "test_r2": -1.3462
+    }
+  },
+  "alignn_bulk_modulus": {
+    "model_id": "alignn_bulk_modulus",
+    "model_key": "alignn",
+    "name": "ALIGNN (Bulk Modulus (Voigt-Reuss-Hill))",
+    "base_name": "ALIGNN",
+    "target_property": "bulk_modulus",
+    "target_name": "Bulk Modulus (Voigt-Reuss-Hill)",
+    "target_unit": "GPa",
+    "model_type": "Graph Neural Network",
+    "family": "gnn",
+    "input_rep": "Atomistic Graph + Line Graph of Triplet Bond Angles",
+    "description": "Atomistic Line Graph Neural Network (Choudhary & DeCost, 2021) alternating atom and bond angle convolutions.",
+    "requirements": [
+      "torch",
+      "jarvis-tools"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\alignn_bulk_modulus.pt",
+    "trained_at": "2026-11-30T11:01:01.788012",
+    "metrics": {
+      "val_mae": 18.2483,
+      "val_rmse": 20.8259,
+      "val_r2": 0.7122,
+      "test_mae": 43.524,
+      "test_rmse": 47.6399,
+      "test_r2": 0.072
+    }
+  },
+  "megnet_bulk_modulus": {
+    "model_id": "megnet_bulk_modulus",
+    "model_key": "megnet",
+    "name": "MEGNet (Bulk Modulus (Voigt-Reuss-Hill))",
+    "base_name": "MEGNet",
+    "target_property": "bulk_modulus",
+    "target_name": "Bulk Modulus (Voigt-Reuss-Hill)",
+    "target_unit": "GPa",
+    "model_type": "Graph Neural Network",
+    "family": "gnn",
+    "input_rep": "Crystal Graph with Global State Attributes",
+    "description": "Materials Graph Network (Chen et al., 2019) with unified atom, bond, and state update functions.",
+    "requirements": [
+      "torch"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\megnet_bulk_modulus.pt",
+    "trained_at": "2026-11-30T11:01:03.951995",
+    "metrics": {
+      "val_mae": 12.8724,
+      "val_rmse": 18.4123,
+      "val_r2": 0.775,
+      "test_mae": 33.5651,
+      "test_rmse": 43.7885,
+      "test_r2": 0.216
+    }
+  },
+  "schnet_bulk_modulus": {
+    "model_id": "schnet_bulk_modulus",
+    "model_key": "schnet",
+    "name": "SchNet (Bulk Modulus (Voigt-Reuss-Hill))",
+    "base_name": "SchNet",
+    "target_property": "bulk_modulus",
+    "target_name": "Bulk Modulus (Voigt-Reuss-Hill)",
+    "target_unit": "GPa",
+    "model_type": "Continuous-Filter GNN",
+    "family": "gnn",
+    "input_rep": "Cartesian Coordinate Positions and Nuclear Charges",
+    "description": "Continuous-filter convolutional network (Sch\u00fctt et al., 2018) modeling interatomic electrostatic and quantum forces.",
+    "requirements": [
+      "torch"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\schnet_bulk_modulus.pt",
+    "trained_at": "2026-11-30T11:01:04.626308",
+    "metrics": {
+      "val_mae": 41.782,
+      "val_rmse": 57.114,
+      "val_r2": -1.1646,
+      "test_mae": 51.2126,
+      "test_rmse": 70.3715,
+      "test_r2": -1.0249
+    }
+  },
+  "m3gnet_bulk_modulus": {
+    "model_id": "m3gnet_bulk_modulus",
+    "model_key": "m3gnet",
+    "name": "M3GNet (Bulk Modulus (Voigt-Reuss-Hill))",
+    "base_name": "M3GNet",
+    "target_property": "bulk_modulus",
+    "target_name": "Bulk Modulus (Voigt-Reuss-Hill)",
+    "target_unit": "GPa",
+    "model_type": "Graph Neural Network",
+    "family": "gnn",
+    "input_rep": "Many-Body Graph with Polynomial Cutoff Envelope",
+    "description": "Universal Materials Graph network (Chen & Ong, 2022) with smooth many-body potential approximations.",
+    "requirements": [
+      "torch"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\m3gnet_bulk_modulus.pt",
+    "trained_at": "2026-11-30T11:01:05.769888",
+    "metrics": {
+      "val_mae": 19.7584,
+      "val_rmse": 32.3519,
+      "val_r2": 0.3055,
+      "test_mae": 59.2621,
+      "test_rmse": 73.8061,
+      "test_r2": -1.2274
+    }
+  },
+  "gat_bulk_modulus": {
+    "model_id": "gat_bulk_modulus",
+    "model_key": "gat",
+    "name": "GAT (Graph Attention Network) (Bulk Modulus (Voigt-Reuss-Hill))",
+    "base_name": "GAT (Graph Attention Network)",
+    "target_property": "bulk_modulus",
+    "target_name": "Bulk Modulus (Voigt-Reuss-Hill)",
+    "target_unit": "GPa",
+    "model_type": "Attentive GNN",
+    "family": "gnn",
+    "input_rep": "Atomistic Graph with Multi-Head Self-Attention",
+    "description": "Multi-head attention mechanism over crystallographic neighbor spheres with edge bias.",
+    "requirements": [
+      "torch"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\gat_bulk_modulus.pt",
+    "trained_at": "2026-11-30T11:01:07.961859",
+    "metrics": {
+      "val_mae": 27.785,
+      "val_rmse": 35.8205,
+      "val_r2": 0.1486,
+      "test_mae": 82.4942,
+      "test_rmse": 98.3121,
+      "test_r2": -2.9521
+    }
+  },
+  "linear_regression_shear_modulus": {
+    "model_id": "linear_regression_shear_modulus",
+    "model_key": "linear_regression",
+    "name": "Linear Regression (Shear Modulus (Voigt-Reuss-Hill))",
+    "base_name": "Linear Regression",
+    "target_property": "shear_modulus",
+    "target_name": "Shear Modulus (Voigt-Reuss-Hill)",
+    "target_unit": "GPa",
+    "model_type": "Traditional ML",
+    "family": "traditional",
+    "input_rep": "Pymatgen Compositional & Structural Descriptors",
+    "description": "Baseline ordinary least squares with Ridge L2 regularization on physical descriptors.",
+    "requirements": [
+      "scikit-learn",
+      "numpy"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\linear_regression_shear_modulus.joblib",
+    "trained_at": "2026-11-30T11:01:15.079709",
+    "metrics": {
+      "val_mae": 17.2822,
+      "val_rmse": 19.6309,
+      "val_r2": 0.2291,
+      "test_mae": 26.6087,
+      "test_rmse": 28.6211,
+      "test_r2": -0.3001
+    }
+  },
+  "random_forest_shear_modulus": {
+    "model_id": "random_forest_shear_modulus",
+    "model_key": "random_forest",
+    "name": "Random Forest Regressor (Shear Modulus (Voigt-Reuss-Hill))",
+    "base_name": "Random Forest Regressor",
+    "target_property": "shear_modulus",
+    "target_name": "Shear Modulus (Voigt-Reuss-Hill)",
+    "target_unit": "GPa",
+    "model_type": "Traditional ML",
+    "family": "traditional",
+    "input_rep": "Pymatgen Compositional & Structural Descriptors",
+    "description": "Ensemble of 100 decorrelated decision trees with feature bootstrap subsampling.",
+    "requirements": [
+      "scikit-learn"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\random_forest_shear_modulus.joblib",
+    "trained_at": "2026-11-30T11:01:15.289037",
+    "metrics": {
+      "val_mae": 6.5706,
+      "val_rmse": 8.7163,
+      "val_r2": 0.848,
+      "test_mae": 11.9141,
+      "test_rmse": 15.4394,
+      "test_r2": 0.6217
+    }
+  },
+  "xgboost_shear_modulus": {
+    "model_id": "xgboost_shear_modulus",
+    "model_key": "xgboost",
+    "name": "XGBoost Regressor (Shear Modulus (Voigt-Reuss-Hill))",
+    "base_name": "XGBoost Regressor",
+    "target_property": "shear_modulus",
+    "target_name": "Shear Modulus (Voigt-Reuss-Hill)",
+    "target_unit": "GPa",
+    "model_type": "Traditional ML",
+    "family": "traditional",
+    "input_rep": "Pymatgen Compositional & Structural Descriptors",
+    "description": "Extreme Gradient Boosting decision trees with second-order gradient optimization.",
+    "requirements": [
+      "xgboost"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\xgboost_shear_modulus.joblib",
+    "trained_at": "2026-11-30T11:01:15.374237",
+    "metrics": {
+      "val_mae": 6.5385,
+      "val_rmse": 8.67,
+      "val_r2": 0.8496,
+      "test_mae": 15.9616,
+      "test_rmse": 19.6363,
+      "test_r2": 0.388
+    }
+  },
+  "svr_shear_modulus": {
+    "model_id": "svr_shear_modulus",
+    "model_key": "svr",
+    "name": "Support Vector Regression (SVR) (Shear Modulus (Voigt-Reuss-Hill))",
+    "base_name": "Support Vector Regression (SVR)",
+    "target_property": "shear_modulus",
+    "target_name": "Shear Modulus (Voigt-Reuss-Hill)",
+    "target_unit": "GPa",
+    "model_type": "Traditional ML",
+    "family": "traditional",
+    "input_rep": "Standardized Compositional & Structural Descriptors",
+    "description": "Epsilon-SVR using Radial Basis Function (RBF) kernel in dual space.",
+    "requirements": [
+      "scikit-learn"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\svr_shear_modulus.joblib",
+    "trained_at": "2026-11-30T11:01:15.403191",
+    "metrics": {
+      "val_mae": 9.0612,
+      "val_rmse": 13.7103,
+      "val_r2": 0.624,
+      "test_mae": 31.4429,
+      "test_rmse": 37.071,
+      "test_r2": -1.1811
+    }
+  },
+  "cgcnn_shear_modulus": {
+    "model_id": "cgcnn_shear_modulus",
+    "model_key": "cgcnn",
+    "name": "CGCNN (Shear Modulus (Voigt-Reuss-Hill))",
+    "base_name": "CGCNN",
+    "target_property": "shear_modulus",
+    "target_name": "Shear Modulus (Voigt-Reuss-Hill)",
+    "target_unit": "GPa",
+    "model_type": "Graph Neural Network",
+    "family": "gnn",
+    "input_rep": "Crystal Graph with Gaussian RBF expanded bond distances",
+    "description": "Crystal Graph Convolutional Neural Network (Xie & Grossman, 2018) with convolutional and softplus pooling.",
+    "requirements": [
+      "torch",
+      "pymatgen"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\cgcnn_shear_modulus.pt",
+    "trained_at": "2026-11-30T11:01:18.708184",
+    "metrics": {
+      "val_mae": 15.3922,
+      "val_rmse": 18.2873,
+      "val_r2": 0.331,
+      "test_mae": 27.6241,
+      "test_rmse": 32.8835,
+      "test_r2": -0.7162
+    }
+  },
+  "alignn_shear_modulus": {
+    "model_id": "alignn_shear_modulus",
+    "model_key": "alignn",
+    "name": "ALIGNN (Shear Modulus (Voigt-Reuss-Hill))",
+    "base_name": "ALIGNN",
+    "target_property": "shear_modulus",
+    "target_name": "Shear Modulus (Voigt-Reuss-Hill)",
+    "target_unit": "GPa",
+    "model_type": "Graph Neural Network",
+    "family": "gnn",
+    "input_rep": "Atomistic Graph + Line Graph of Triplet Bond Angles",
+    "description": "Atomistic Line Graph Neural Network (Choudhary & DeCost, 2021) alternating atom and bond angle convolutions.",
+    "requirements": [
+      "torch",
+      "jarvis-tools"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\alignn_shear_modulus.pt",
+    "trained_at": "2026-11-30T11:01:23.757498",
+    "metrics": {
+      "val_mae": 11.855,
+      "val_rmse": 14.5475,
+      "val_r2": 0.5766,
+      "test_mae": 20.5005,
+      "test_rmse": 24.0803,
+      "test_r2": 0.0797
+    }
+  },
+  "megnet_shear_modulus": {
+    "model_id": "megnet_shear_modulus",
+    "model_key": "megnet",
+    "name": "MEGNet (Shear Modulus (Voigt-Reuss-Hill))",
+    "base_name": "MEGNet",
+    "target_property": "shear_modulus",
+    "target_name": "Shear Modulus (Voigt-Reuss-Hill)",
+    "target_unit": "GPa",
+    "model_type": "Graph Neural Network",
+    "family": "gnn",
+    "input_rep": "Crystal Graph with Global State Attributes",
+    "description": "Materials Graph Network (Chen et al., 2019) with unified atom, bond, and state update functions.",
+    "requirements": [
+      "torch"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\megnet_shear_modulus.pt",
+    "trained_at": "2026-11-30T11:01:25.775642",
+    "metrics": {
+      "val_mae": 10.8637,
+      "val_rmse": 14.9875,
+      "val_r2": 0.5506,
+      "test_mae": 19.4969,
+      "test_rmse": 24.3788,
+      "test_r2": 0.0567
+    }
+  },
+  "schnet_shear_modulus": {
+    "model_id": "schnet_shear_modulus",
+    "model_key": "schnet",
+    "name": "SchNet (Shear Modulus (Voigt-Reuss-Hill))",
+    "base_name": "SchNet",
+    "target_property": "shear_modulus",
+    "target_name": "Shear Modulus (Voigt-Reuss-Hill)",
+    "target_unit": "GPa",
+    "model_type": "Continuous-Filter GNN",
+    "family": "gnn",
+    "input_rep": "Cartesian Coordinate Positions and Nuclear Charges",
+    "description": "Continuous-filter convolutional network (Sch\u00fctt et al., 2018) modeling interatomic electrostatic and quantum forces.",
+    "requirements": [
+      "torch"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\schnet_shear_modulus.pt",
+    "trained_at": "2026-11-30T11:01:26.781421",
+    "metrics": {
+      "val_mae": 15.7793,
+      "val_rmse": 19.8154,
+      "val_r2": 0.2145,
+      "test_mae": 25.7318,
+      "test_rmse": 33.6759,
+      "test_r2": -0.7999
+    }
+  },
+  "m3gnet_shear_modulus": {
+    "model_id": "m3gnet_shear_modulus",
+    "model_key": "m3gnet",
+    "name": "M3GNet (Shear Modulus (Voigt-Reuss-Hill))",
+    "base_name": "M3GNet",
+    "target_property": "shear_modulus",
+    "target_name": "Shear Modulus (Voigt-Reuss-Hill)",
+    "target_unit": "GPa",
+    "model_type": "Graph Neural Network",
+    "family": "gnn",
+    "input_rep": "Many-Body Graph with Polynomial Cutoff Envelope",
+    "description": "Universal Materials Graph network (Chen & Ong, 2022) with smooth many-body potential approximations.",
+    "requirements": [
+      "torch"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\m3gnet_shear_modulus.pt",
+    "trained_at": "2026-11-30T11:01:28.025943",
+    "metrics": {
+      "val_mae": 11.9806,
+      "val_rmse": 15.9597,
+      "val_r2": 0.4905,
+      "test_mae": 16.1271,
+      "test_rmse": 21.3356,
+      "test_r2": 0.2775
+    }
+  },
+  "gat_shear_modulus": {
+    "model_id": "gat_shear_modulus",
+    "model_key": "gat",
+    "name": "GAT (Graph Attention Network) (Shear Modulus (Voigt-Reuss-Hill))",
+    "base_name": "GAT (Graph Attention Network)",
+    "target_property": "shear_modulus",
+    "target_name": "Shear Modulus (Voigt-Reuss-Hill)",
+    "target_unit": "GPa",
+    "model_type": "Attentive GNN",
+    "family": "gnn",
+    "input_rep": "Atomistic Graph with Multi-Head Self-Attention",
+    "description": "Multi-head attention mechanism over crystallographic neighbor spheres with edge bias.",
+    "requirements": [
+      "torch"
+    ],
+    "seed": 42,
+    "status": "trained",
+    "checkpoint_path": "D:\\CrystalMind\\models\\checkpoints\\gat_shear_modulus.pt",
+    "trained_at": "2026-11-30T11:01:30.020802",
+    "metrics": {
+      "val_mae": 15.3135,
+      "val_rmse": 19.9783,
+      "val_r2": 0.2015,
+      "test_mae": 36.7209,
+      "test_rmse": 44.5051,
+      "test_r2": -2.1436
+    }
+  }
+}

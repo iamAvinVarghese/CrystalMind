@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Large raw archives (downloadable via JARVIS-DFT pipeline)
+data/raw/*.zip
+data/raw/*.json
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
